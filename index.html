@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<link rel="stylesheet" href="pootstrap.min.css">
+<style>
+body {
+      background-color: #0f0f1a;
+      color: white;
+      font-family: "Poppins", sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin-top: 120px;
+    }
+#bod{
+    text-align:center ;
+}
+#jour{
+    text-align: end;
+}
+#d1{
+    /* text-align:end; */
+    border: 2px solid;
+    height: 1000px;
+    width:60%;
+    border-radius: 10px;
+    box-shadow: 2px 2px 2px 2px rgb(100, 98, 98);
+
+}
+#div{
+    justify-content:center ;
+    margin: auto;
+    /* background-color: brown; */
+}
+
+#textare{
+    
+    /* margin-left: 500px;
+    margin-right: 500px; */
+    width: 100%;
+    height: 100px;
+    color: white;
+    background-color: black;
+    box-shadow: 2px 2px 2px 2px rgb(100, 98, 98);
+    border-radius: 10px;
+    margin-bottom: 10px;
+
+}
+#div1{
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    
+}
+#div2{
+    display: block;
+    
+}
+.p1{
+   width: 30%;
+   height: 60px;
+   border-radius: 10px;
+   /* background-color: red; */
+   justify-content: center;
+   margin:auto ;
+   padding: 10px;
+   font-size: 30px;
+    box-shadow: 2px 2px 2px 2px black;
+   
+
+}
+
+#ch-ar:hover {
+  scale: 0.98;
+}
+#ch-ar{
+    
+    background-color: darkslateblue;
+
+}
+#mo-t:hover {
+  scale: 0.98;
+}
+#mo-t{
+    
+    background-color:chocolate;
+    width: 20%;
+}
+#phr-ase:hover {
+  scale: 0.98;
+}
+#phr-ase{
+    
+    background-color:darkviolet;
+}
+
+
+
+.inp1{
+    
+width: 300px; 
+height: 30px;
+}
+#im:hover {
+  scale: 0.98;
+}
+#im{
+    border-radius:50% ;
+    
+}
+h1{
+    
+    font-size: 50px;
+    text-align: center;
+}
+.spnp{
+    font-size: 20px;
+    position: absolute;
+}
+#d1{
+   margin-top: 80px;
+   font-family: "Poppins", sans-serif;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 80px;
+}
+.color1{
+    background-color: black;
+}
+.color2{
+    background-color: white;
+
+}
+
+.colort1{
+    color:white ;
+}
+.colort2{
+    color:black ;
+
+}
+.colo1{
+    color:white ;
+}
+.colo2{
+    color:black ;
+
+}
+#rangevalue{
+    color: white;
+}
+#splan{
+    color: white;
+}
+
+#conrang{
+margin: auto;
+margin-left: 5px;
+}
+ .letter {
+      height: auto;
+      width: 100%;
+    }
+
+    .letter span {
+      font-size: 12px;
+      color: #bbb;
+    }
+    .letter-density {
+      margin-top: 15px;
+    }
+    
+    .bar {
+      height: 6px;
+      background: #7b5cff;
+      border-radius: 5px; 
+    }
+    #div2{
+width: 100%;    }
+    #more-content {
+
+  /* display: none; */
+}
+#content{
+    height: 200px;
+    overflow: hidden;
+    overflow: scroll;
+    margin-top: 10px;
+}
+/* @media only screen and (max-width: 300px) {
+   } */
+    @media  (max-width: 600px) {
+    body {
+        padding: 100px;
+    }
+    }
+</style>
+<body id="bod" >
+<div id="d1">
+    <div id="jour"> <img id="im" height="40px" src="chamse1.jpg" width="40px" alt=""></div>
+    <div> <h1 id="titr">Analyse your text <br> in real-time.</h1></div>
+
+    <div id="div">
+        
+          <textarea name="" id="textare"></textarea>
+       
+    </div>
+    <div><input type="checkbox" onclick="Space()"><span id="spn1">Exclude Spaces</span><input type="checkbox"><span id="spn2">Set Character Limit</span> <span>Approx.reading time:</span></div>
+    <div id="div1">
+        <p  class="p1" id="ch-ar">00 <span class="spnp"> <br>Total <br> Characteres</span></p>
+        <p  class="p1" id="mo-t">00 <span class="spnp"> <br>Total <br> Characteres</span></p>
+        <p  class="p1" id="phr-ase">00 <span class="spnp"> <br>Total <br> Characteres</span></p>
+
+    </div>
+    <br>
+    <!-- <div style="width: 300px; height: 150px; border: 1px solid #000; overflow-y: scroll;">
+  
+</div> -->
+<div id="content">
+  <div id="more-content" style="display: none;" style="width: 200px; height: 100px; overflow: scroll;">
+  
+    <div class="letter-density" id="div2"  ></div>
+  </div>
+</div>
+  <button id="see-more" class="btn btn-primary">See more</button>
+    <script>
+    let dirang1_2 = document.getElementById("dirang1_2")
+    let textare = document.getElementById("textare")
+    let char = document.getElementById("ch-ar")
+    let mot = document.getElementById("mo-t")
+    let phrase = document.getElementById("phr-ase")
+    let div2 = document.getElementById('div2')
+
+    textare.addEventListener("input" , function(){ // mni dahkal les donnes bla click
+     let text = textare.value
+      // Counts
+    
+     let charA = text.length
+     let motA = text.trim().split(/\s+/).length //split(/\s+/) ll traverse à lespase 
+     let phraseA = text.trim().split(/\n|\./).length
+    
+     char.innerHTML=charA
+     mot.innerHTML=motA
+     phrase.innerHTML=phraseA
+    
+      console.log(div2)
+      div2.innerHTML = "<h4>Letter Density</h4>";
+      
+      // Letter frequency
+      const letters = text.replace(/^[a-z][A-Z]$/, '').toUpperCase();
+      console.log(letters)
+      
+      const freq = {};
+      for (let char of letters) {
+        freq[char] = (freq[char] || 0) + 1;
+      }
+
+      const entries = Object.entries(freq).sort((a, b) => b[1] - a[1]).slice(0, 100);
+      div2.innerHTML = "<h4>Letter Density</h4>";
+      entries.forEach(([letter, count]) => {
+        const percent = ((count / letters.length) * 100).toFixed(2);
+        div2.innerHTML += `
+          <div class="letter">
+            <span>${letter}: ${count} (${percent}%)</span>
+            <div class="bar" style="width:${percent}%"></div>
+          </div>
+        `;
+      });
+      })
+       let im =document.getElementById('im')
+    let titr =document.getElementById('titr')
+    let bod =document.getElementById('bod')
+    let spn1 =document.getElementById('spn1')
+    let spn2 =document.getElementById('spn2')
+
+    im.addEventListener('click',(e)=>{
+            bod.classList.add("color1")
+            titr.classList.add("colort1")
+            spn1.classList.add("colo1")
+            spn2.classList.add("colo1")
+            bod.classList.toggle("color2") 
+            titr.classList.toggle("colort2") 
+            im.src='chms.jpg'
+            spn1.classList.toggle("colo2") 
+            spn2.classList.toggle("colo2") 
+    })
+    document.getElementById('see-more').addEventListener('click', function() {
+  var moreContent = document.getElementById('more-content');
+  if (moreContent.style.display === 'none') {
+    moreContent.style.display = 'block';
+    this.textContent = 'عرض أقل';
+  } else {
+    moreContent.style.display = 'none';
+    this.textContent = 'عرض المزيد';
+  }
+});
+    </script>
+</body>
+</html>
